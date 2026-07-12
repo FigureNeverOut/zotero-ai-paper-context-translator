@@ -1,0 +1,18 @@
+{
+  "addons": {
+    "ai-paper-context-translator@example.com": {
+      "updates": [
+        {
+          "version": "0.1.8",
+          "update_link": "https://raw.githubusercontent.com/FigureNeverOut/zotero-ai-paper-context-translator/main/dist/ai-paper-context-translator-0.1.8.xpi",
+          "applications": {
+            "zotero": {
+              "strict_min_version": "9.0.0",
+              "strict_max_version": "9.9.9"
+            }
+          }
+        }
+      ]
+    }
+  }
+}

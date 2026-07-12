@@ -1,0 +1,15 @@
+{
+  "manifest_version": 2,
+  "name": "AI 论文语境智译",
+  "version": "0.1.8",
+  "description": "首次打开论文时后台通读全文，选中文字后结合全文语境进行智能中文翻译。",
+  "author": "Codex + User",
+  "applications": {
+    "zotero": {
+      "id": "ai-paper-context-translator@example.com",
+      "update_url": "https://raw.githubusercontent.com/FigureNeverOut/zotero-ai-paper-context-translator/main/updates.json",
+      "strict_min_version": "9.0.0",
+      "strict_max_version": "9.9.9"
+    }
+  }
+}
